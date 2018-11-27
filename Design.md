@@ -32,6 +32,7 @@
   - client can request a password reset
   - registration can require email verification
   - game replays are implemented
+    - this will be a tricky one, since as i understand it replays rely on recording and playing back protobuf commands; our internal representation of these will necessarily be different from the client's
 - future plans
   - TODO: evaluate difficulty and priority of these once we reach 1.0
 
