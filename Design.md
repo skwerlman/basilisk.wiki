@@ -38,11 +38,19 @@
 
 # Supervision Tree
 
-<!-- ├ ─ └ -->
+<!-- ├ ─ └ │ -->
 ```
 Basilisk.Supervisor
 ├─ Basilisk.Repo
-...
+├─ Basilisk.Room.RoomSupervisor
+│  ├─ Basilisk.Room
+│  ├─ Basilisk.Room
+│  └─ ...
+├─ Basilisk.Client.ClientSupervisor
+│  ├─ Basilisk.Client
+│  ├─ Basilisk.Client
+│  └─ ...
+... TODO
 ```
 
 # Module Responsibility
