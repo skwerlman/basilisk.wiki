@@ -42,13 +42,13 @@
 ```
 Basilisk.Supervisor
 ├─ Basilisk.Repo
-├─ Basilisk.Room.RoomSupervisor
-│  ├─ Basilisk.Room
-│  ├─ Basilisk.Room
+├─ Basilisk.Room
+│  ├─ Basilisk.Room.Worker
+│  ├─ Basilisk.Room.Worker
 │  └─ ...
-├─ Basilisk.Client.ClientSupervisor
-│  ├─ Basilisk.Client
-│  ├─ Basilisk.Client
+├─ Basilisk.Client
+│  ├─ Basilisk.Client.Worker
+│  ├─ Basilisk.Client.Worker
 │  └─ ...
 ... TODO
 ```
