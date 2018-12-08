@@ -42,12 +42,13 @@
 ```
 Basilisk.Supervisor
 ├─ Basilisk.Repo
+├─ Basilisk.Socket
+│  ├─ Basilisk.Socket.Handler
+│  └─ ...
 ├─ Basilisk.Room
-│  ├─ Basilisk.Room.Worker
 │  ├─ Basilisk.Room.Worker
 │  └─ ...
 ├─ Basilisk.Client
-│  ├─ Basilisk.Client.Worker
 │  ├─ Basilisk.Client.Worker
 │  └─ ...
 ... TODO
@@ -56,8 +57,13 @@ Basilisk.Supervisor
 # Module Responsibility
 
 ## `Basilisk`
+Has version info baked in at compilation time, as well as housing some config info
 
 ## `Basilisk.Repo`
 Responsible for managing all database communication via `ecto`
 
-## `Basilisk.`
+## `Basilisk.Socket`
+A `:ranch` supervisor to handle incoming connections
+
+## `Basilisk.Socket.Handler`
+A worker module designed to decode incoming protobuf messages and convert them to internal server actions
